@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Машинка</title>
+<style>
+  body {
+    margin: 0;
+    height: 600px;
+    background: #87ceeb;
+  }
+  .solnche {
+    position: absolute;
+    top: 40px;
+    right: 60px;
+    width: 80px;
+    height: 80px;
+    background: yellow;
+    border-radius: 50%;
+  }
+  .road {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 120px;
+    background: #555;
+  }
+  .car {
+    position: absolute;
+    bottom: 138px;
+    left: 0px;
+    width: 200px;
+    height: 60px;
+    background: red;
+    animation: drive 5s linear forwards;
+  }
+  .colesa {
+    position: absolute;
+    bottom: -18px;
+    width: 36px;
+    height: 36px;
+    background: black;
+    border-radius: 50%;
+  }
+  .back { left: 25px; }
+  .front { right: 25px; }
+  @keyframes drive {
+    from { left: 0px; }
+    to { left: calc(100% - 250px); }
+  }
+</style>
+</head>
+<body>
+<div class="solnche"></div>
+<div class="road"></div>
+<div class="car">
+  <span class="colesa back"></span>
+  <span class="colesa front"></span>
+</div>
+</body>
+</html>
